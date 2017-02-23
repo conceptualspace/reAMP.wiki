@@ -6,3 +6,21 @@ http://chimera.labs.oreilly.com/books/1234000001552/pr01.html
 ffmpeg binaries:
 
 https://github.com/iteufel/nwjs-ffmpeg-prebuilt/releases
+
+EQ parameters:
+
+- wide Q for cut,
+- narrow Q for boost
+
+- Lo shelving @ 250Hz 
+- Mid1 Bell @ 350Hz
+- Mid2 Bell @ 2KHz
+- Hi Shelving @ 2.5Khz
+
+- Lo & Hi are full cut/+6
+- Mids are -30/+6
+
+- app needs to define:
+ - center frequency
+ - gain
+ - Q (width)
