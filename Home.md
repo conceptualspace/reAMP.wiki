@@ -9,8 +9,7 @@ https://github.com/iteufel/nwjs-ffmpeg-prebuilt/releases
 
 EQ parameters:
 
-- wide Q for cut,
-- narrow Q for boost
+- wide Q for cut, narrow Q for boost
 
 - Lo shelving @ 250Hz 
 - Mid1 Bell @ 350Hz
